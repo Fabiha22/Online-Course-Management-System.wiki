@@ -21,5 +21,5 @@ Progganwesh is a web based platform designed to bring together technology, creat
 
 The platform targets web browsers on both desktop and mobile devices, ensuring accessibility and user convenience. Visually, it adopts a modern and minimalistic design with clean layouts, intuitive navigation, and vibrant highlights that reflect creativity and innovation. The audio style is subtle and functional, featuring soft background tones and notification cues that enhance user interaction without distraction.
 
-![alt](url)
+
 ![WhatsApp Image 2025-09-17 at 10 15 17_538d1afe](https://github.com/user-attachments/assets/7a951e3c-6752-450b-8203-35c1477e9c59)
