@@ -15,7 +15,7 @@ Umme Farhana Sumaiya - 2254901127
 **Project title:** Progganwesh : We are going to develope an online course management platform named Progganwesh. The name is derived from the Bengali words Proggya (knowledge) and Anwesh (exploration). With Progganwesh, users can embark on a journey to discover, explore, and gain knowledge through our courses. 
 
 
-**# //Overview**
+# **Overview:**
 
 Progganwesh is a web based platform designed to bring together technology, creativity, and community engagement under one digital space. The project tells the story of a collaborative hub where students, instructors can present their work, exchange knowledge, and participate in interactive activities. Its core aim is to create a seamless environment that blends cultural expression with technological advancement. We have used HTML & CSS as frontend language, Node.js & JavaScript as Backend Language in our project. We also used Tailwind CSS and Express.js as repectively Frontend and Backend Framework. For Database, we have choosen MySQL.
 
