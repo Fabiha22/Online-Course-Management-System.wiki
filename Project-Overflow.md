@@ -1,5 +1,17 @@
+//Team and Title details
+Team memebers:
+
+Fabiha Tasnim - 2254901051
+Anika Afrida - 2254901063
+Sadia Afrin Nirjhar - 2254901065
+Afsana Tanjum Anonna - 2254901083
+Umme Farhana Sumaiya - 2254901127
+
+Project title: Progganwesh : We are going to develope an online course management platform named Progganwesh. The name is derived from the Bengali words Proggya (knowledge) and Anwesh (exploration). With Progganwesh, users can embark on a journey to discover, explore, and gain knowledge through our courses. 
+
+
 **# //Overview**
 
-Progganwesh is a web based platform designed to bring together technology, creativity, and community engagement under one digital space. The project tells the story of a collaborative hub where students, instructors can present their work, exchange knowledge, and participate in interactive activities. Its core aim is to create a seamless environment that blends cultural expression with technological advancement.
+Progganwesh is a web based platform designed to bring together technology, creativity, and community engagement under one digital space. The project tells the story of a collaborative hub where students, instructors can present their work, exchange knowledge, and participate in interactive activities. Its core aim is to create a seamless environment that blends cultural expression with technological advancement. We have used HTML & CSS as frontend language, Node.js & JavaScript as Backend Language in our project. We also used Tailwind CSS and Express.js as repectively Frontend and Backend Framework. For Database, we have choosen MySQL.
 
 The platform targets web browsers on both desktop and mobile devices, ensuring accessibility and user convenience. Visually, it adopts a modern and minimalistic design with clean layouts, intuitive navigation, and vibrant highlights that reflect creativity and innovation. The audio style is subtle and functional, featuring soft background tones and notification cues that enhance user interaction without distraction.
