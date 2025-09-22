@@ -23,3 +23,65 @@ The platform targets web browsers on both desktop and mobile devices, ensuring a
 
 
 ![WhatsApp Image 2025-09-17 at 10 15 17_538d1afe](https://github.com/user-attachments/assets/7a951e3c-6752-450b-8203-35c1477e9c59)
+
+*6. Assets*
+
+*Images/Graphics*
+
+        *Login / Signup / Password*
+
+* App logo (header/login page)
+* Background images for login/signup pages
+* Icons for user roles: Admin, Student, Instructor
+* Icon for “Forgot Password” / security question
+
+
+       *Student Part*
+       * Course thumbnails/images
+    * Icons/buttons for:
+
+* Enroll
+* Download materials
+* Search
+* Category filter
+* Retake quiz
+* One-to-one talk
+* Rating & comments
+* Self-progress
+* Certificate download
+* Paid course
+* Time required
+* Dashboard
+* Receipt download
+* Profile picture/avatar (default and user-uploaded)
+* Progress bar graphics
+* Badge/certificate icons
+* Dashboard widgets/icons
+
+
+       *Admin Part*
+       * Icons/buttons for:
+
+* People management (students, instructors)
+* Feedback/review
+* Course management (add, edit, delete course, video content, categorize courses)
+* Admin dashboard icons/widgets
+
+
+     *Instructor Part*
+     * Icons/buttons for:
+
+* One-to-one talk
+* Quiz management (add/edit questions)
+* Profile management
+* Assignment submission/review
+
+
+*Audio / Sound Effects (Optional)*
+
+* Notification sounds for messages or alerts
+* Confirmation sounds for successful actions (enroll, submit, download)
+* Error sounds for invalid login, failed submission, or failed payment
+
+
+
