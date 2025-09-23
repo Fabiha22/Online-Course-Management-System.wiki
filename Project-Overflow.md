@@ -32,6 +32,7 @@ The platform targets web browsers on both desktop and mobile devices, ensuring a
 ### Time Required, Receipt Download
 ![p2](https://github.com/user-attachments/assets/ceb9908d-d739-4810-a5cf-302516381f85)
 
+**# Usage**
 In our Online Course Management System, users interact with the platform through clearly defined roles and actions, each producing specific results and system responses.
 
 Login and Authentication:
