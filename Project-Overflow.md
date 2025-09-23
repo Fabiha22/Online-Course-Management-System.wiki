@@ -20,7 +20,7 @@ Progganwesh is a web based platform designed to bring together technology, creat
 
 The platform targets web browsers on both desktop and mobile devices, ensuring accessibility and user convenience. Visually, it adopts a modern and minimalistic design with clean layouts, intuitive navigation, and vibrant highlights that reflect creativity and innovation. The audio style is subtle and functional, featuring soft background tones and notification cues that enhance user interaction without distraction.
 
-
+# **Project flow screens and flow:**
 ![WhatsApp Image 2025-09-17 at 10 15 17_538d1afe](https://github.com/user-attachments/assets/7a951e3c-6752-450b-8203-35c1477e9c59)
 # **User Interface:**
 ![ui](https://github.com/user-attachments/assets/9a90e90e-2b35-4298-8c88-766e5b3434e4)
@@ -30,6 +30,10 @@ The platform targets web browsers on both desktop and mobile devices, ensuring a
 ![p1](https://github.com/user-attachments/assets/2686eb63-85be-4759-9758-39f2c2d4ce66)
 ### Time Required, Receipt Download
 ![p2](https://github.com/user-attachments/assets/ceb9908d-d739-4810-a5cf-302516381f85)
+### Student Progress dashboard and rating.
+![dashboard](https://github.com/user-attachments/assets/5865beff-b7e0-4b65-b433-2baf37b7061a)
+### Instructor's quiz management
+![quiz](https://github.com/user-attachments/assets/bb68b902-8d31-4ab9-b7cb-8d45e2b8651f)
 
 
 # **Usage:**
