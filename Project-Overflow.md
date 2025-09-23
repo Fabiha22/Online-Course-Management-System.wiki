@@ -32,6 +32,57 @@ The platform targets web browsers on both desktop and mobile devices, ensuring a
 ### Time Required, Receipt Download
 ![p2](https://github.com/user-attachments/assets/ceb9908d-d739-4810-a5cf-302516381f85)
 
+In our Online Course Management System, users interact with the platform through clearly defined roles and actions, each producing specific results and system responses.
+
+Login and Authentication:
+Every user must first log in with valid credentials. A successful login event automatically redirects the user to a personalized dashboard based on their role. Failed login attempts trigger an error message, prompting the user to re-enter their details.
+
+Student Flow:
+Students access a dashboard where they can browse available courses with course details, previews and requirements.
+
+Enrollment: 
+Free courses can be joined instantly, while paid courses require approval and possibly payment verification before access is granted. A successful enrollment event unlocks course materials, lectures and resources.
+
+Assignments and Quizzes: 
+Students can submit assignments or attempt quizzes within deadlines. Each submission generates an acknowledgment message and the teacher receives a notification. Quiz attempts are automatically graded or stored in the database for manual review, with results shown on the student’s progress tracker.
+
+Progress Tracking: 
+The system updates visual indicators like progress bars or grade summaries, allowing students to see completed tasks, pending submissions and overall performance.
+
+Teacher Flow:
+Teachers are provided with tools to create and manage courses.
+
+Course Creation: 
+Teachers can upload course descriptions, multimedia materials, assignments and quizzes. A confirmation message ensures materials are published successfully.
+
+Interaction: 
+Teachers can send announcements or direct messages to students and system events like assignment submission trigger notifications for the teacher to review.
+
+Assessment: 
+After reviewing submissions, teachers can provide grades and feedback, which are instantly stored in the system and visible to students.
+
+Admin Flow:
+Administrators oversee the platform’s operation and ensure quality control.
+
+User Management: 
+Admins can approve new registrations, suspend accounts etc.
+
+Course Management: 
+Admins verify and approve newly created courses, edit details if necessary and ensure compliance with platform rules.
+
+Monitoring & Reports: 
+Admin dashboards display analytics, such as active users, course engagement and performance statistics. Generating a report is an event that exports structured data (CSV, PDF, etc.).
+
+Event Examples:
+A successful login → redirects to the role-specific dashboard.
+A course enrollment → grants material access and updates the student’s dashboard.
+An assignment submission → notifies the teacher and stores the file in the database.
+A quiz attempt → records results automatically in the system database.
+Feedback submission → creates an entry that teachers or admins can review and respond to.
+
+Overall, every action in the system—from login to course management—is event-driven, with real-time notifications, stored records and visual feedback (such as confirmation messages or updated progress indicators) to guide the user experience smoothly.
+
+
 # **Asset**
 
 **Images/Graphics**
