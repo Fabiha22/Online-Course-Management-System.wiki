@@ -35,6 +35,10 @@ The platform targets web browsers on both desktop and mobile devices, ensuring a
 ![dashboard](https://github.com/user-attachments/assets/5865beff-b7e0-4b65-b433-2baf37b7061a)
 ### Instructor's quiz management
 ![quiz](https://github.com/user-attachments/assets/bb68b902-8d31-4ab9-b7cb-8d45e2b8651f)
+### Course Enrollment
+![p1](https://github.com/user-attachments/assets/0eb2d750-55fb-46cc-aada-b80227663844)
+### Quiz
+![p2](https://github.com/user-attachments/assets/f1d2823a-64b1-42cf-9c3d-a5f7a25598e3)
 
 
 # **Usage:**
