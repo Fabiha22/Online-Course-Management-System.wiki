@@ -28,7 +28,7 @@ The platform targets web browsers on both desktop and mobile devices, ensuring a
 ![user_interface](https://github.com/user-attachments/assets/317bb171-f845-463a-8393-399f02e95e0f)
 ### Login/Signup, Student Dashboard
 ![p1](https://github.com/user-attachments/assets/2686eb63-85be-4759-9758-39f2c2d4ce66)
-### Time Required, Receipt Download
+### Paid Course, Time Required, Receipt Download
 ![p2](https://github.com/user-attachments/assets/ceb9908d-d739-4810-a5cf-302516381f85)
 ### Student Progress dashboard and rating.
 ![dashboard](https://github.com/user-attachments/assets/5865beff-b7e0-4b65-b433-2baf37b7061a)
@@ -97,7 +97,7 @@ Login / Signup / Password
 * App logo (header/login page)
 * Background images for login/signup pages
 * Icons for user roles: Admin, Student, Instructor
-* * Icon for “Forgot Password” / security question
+* Icon for “Forgot Password”
 
 
 **Student Part**
