@@ -1,5 +1,3 @@
-# **Team and Title details**
-
 Team memebers:
 
 Fabiha Tasnim - 2254901051
@@ -12,8 +10,7 @@ Afsana Tanjum Anonna - 2254901083
 
 Umme Farhana Sumaiya - 2254901127
 
-**Project title:** Progganwesh : We are going to develope an online course management platform named Progganwesh. The name is derived from the Bengali words Proggya (knowledge) and Anwesh (exploration). With Progganwesh, users can embark on a journey to discover, explore, and gain knowledge through our courses. 
-
+Project title: Progganwesh : We are going to develope an online course management platform named Progganwesh. The name is derived from the Bengali words Proggya (knowledge) and Anwesh (exploration). With Progganwesh, users can embark on a journey to discover, explore, and gain knowledge through our courses.
 
 # **Overview:**
 
