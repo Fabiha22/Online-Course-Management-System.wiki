@@ -27,6 +27,10 @@ The platform targets web browsers on both desktop and mobile devices, ensuring a
 ![ui](https://github.com/user-attachments/assets/9a90e90e-2b35-4298-8c88-766e5b3434e4)
 ### Admin's interface
 ![user_interface](https://github.com/user-attachments/assets/317bb171-f845-463a-8393-399f02e95e0f)
+### Login/Signup, Student Dashboard
+![p1](https://github.com/user-attachments/assets/2686eb63-85be-4759-9758-39f2c2d4ce66)
+### Time Required, Receipt Download
+![p2](https://github.com/user-attachments/assets/ceb9908d-d739-4810-a5cf-302516381f85)
 
 # **Asset**
 
