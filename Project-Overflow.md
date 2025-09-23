@@ -23,7 +23,7 @@ The platform targets web browsers on both desktop and mobile devices, ensuring a
 
 
 ![WhatsApp Image 2025-09-17 at 10 15 17_538d1afe](https://github.com/user-attachments/assets/7a951e3c-6752-450b-8203-35c1477e9c59)
-# # **User Interface:**
+# **User Interface:**
 ![ui](https://github.com/user-attachments/assets/9a90e90e-2b35-4298-8c88-766e5b3434e4)
 
 # **Asset**
