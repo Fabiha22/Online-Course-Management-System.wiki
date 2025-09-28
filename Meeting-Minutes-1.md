@@ -1,6 +1,8 @@
-# Meeting Minutes – 1
+# Meeting Minutes 1
 
 ## Date/Location/Time
+***
+
 10-09-2025, Discord (Project Server), 22:35 - 23:59
 
 ## Attendees:
@@ -32,5 +34,20 @@ Coding Standards: Assigned to Nirjhar and Anika (at least 2 standards)
 Documentation Tools: Assigned to Anonna, Fabiha, and Sumaiya (1–2 tools with summary of usage, advantages, disadvantages)
 
 ## Actions
-Coding Standards Documentation: Nirjhar & Anika → Target Date: [15/09/2025], Outcome: List of at least 2 coding standards documented and shared with team
-Documentation Tool Research: Anonna, Fabiha, Sumaiya → Target Date: [15/09/2025], Outcome: 2 tools selected with pros, cons, usage summary
+{| class="wikitable" style="width:100%;"
+! Task
+! Assigned To
+! Target Date
+! Outcome
+|-
+| Coding Standards Documentation
+| SAN & AA
+| 15/09/2025
+| List of at least 2 coding standards documented and shared with team
+|-
+| Documentation Tool Research
+| ATA, FT, UFS
+| 15/09/2025
+| 2 tools selected with pros, cons, usage summary
+|}
+
