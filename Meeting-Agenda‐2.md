@@ -1,8 +1,8 @@
-📌 Meeting Agenda – 2 (Documentation Discussion)
+📌 # **Meeting Agenda – 2 (Documentation Discussion)**
 
 Date/Location: 27-September-2025  (Project Server)
 
-Information Updates / Reminders
+# **Information Updates / Reminders**
 
 Discussion focused on Project Documentation for Progganwesh (Online Course Management Platform).
 
@@ -10,7 +10,7 @@ Team explored the importance of documentation, its purpose, and suitable tools.
 
 Emphasis on integrating code + documentation for consistency and project transparency.
 
-Decisions Needed
+# **Decisions Needed**
 
 Which documentation format to follow (SRS, Agile docs, README-driven, Wiki-based)?
 
@@ -20,7 +20,7 @@ Should we maintain documentation in a centralized wiki (e.g., GitHub Wiki, Notio
 
 Decide on the style/standard of documentation (e.g., JSDoc standard for functions, README.md for high-level docs).
 
-General Items
+# **General Items**
 
 Assign 1–2 members to finalize the documentation tool (summarize usage, advantages, disadvantages).
 
@@ -32,13 +32,13 @@ Plan for future documentation updates (API reference, deployment guide, user man
 
 ------------------------------------------------------------------------------------------------------------------------------
 
-📌 Meeting Agenda – 2 (Coding Standard Discussion)
+# **📌 Meeting Agenda – 2 (Coding Standard Discussion)**
 
 
 Date/Location: 27-September-2025 (Project Server)
 Project: Progganwesh (Online Course Management Platform)
 
-Information Updates / Reminders
+# **Information Updates / Reminders**
 
 Need consistent coding practices across the team.
 
@@ -46,7 +46,7 @@ Code documentation must follow a unified style (e.g., JSDoc).
 
 Code reviews will check for adherence to standards.
 
-Decisions Needed
+# **Decisions Needed**
 
 Which coding style guide to follow (Airbnb, Google, or custom)?
 
@@ -58,7 +58,7 @@ Commenting/documentation rules (inline vs. JSDoc vs. README notes).
 
 Commit message standard (Conventional Commits or custom format).
 
-General Items
+# **General Items**
 
 Assign members to draft coding standards (syntax, naming, formatting).
 
