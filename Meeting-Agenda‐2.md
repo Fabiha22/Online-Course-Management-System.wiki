@@ -32,34 +32,38 @@ Plan for future documentation updates (API reference, deployment guide, user man
 
 ------------------------------------------------------------------------------------------------------------------------------
 
-Meeting Agenda – 2 (Coding Style Discussion)
+📌 Meeting Agenda – 2 (Coding Standard Discussion)
 
-Date/Location: 27-September-2025  (Project Server)
+
+Date/Location: 27-September-2025 (Project Server)
+Project: Progganwesh (Online Course Management Platform)
 
 Information Updates / Reminders
 
-Discussion focused on Project Documentation for Progganwesh (Online Course Management Platform).
+Need consistent coding practices across the team.
 
-Team explored the importance of documentation, its purpose, and suitable tools.
+Code documentation must follow a unified style (e.g., JSDoc).
 
-Emphasis on integrating code + documentation for consistency and project transparency.
+Code reviews will check for adherence to standards.
 
 Decisions Needed
 
-Which documentation format to follow (SRS, Agile docs, README-driven, Wiki-based)?
+Which coding style guide to follow (Airbnb, Google, or custom)?
 
-Which documentation tools to use for JavaScript/Node.js projects (JSDoc, Docco, TypeDoc, ESDoc, etc.)?
+Should we enforce linting & formatting with ESLint + Prettier?
 
-Should we maintain documentation in a centralized wiki (e.g., GitHub Wiki, Notion, Confluence) or inside the repository?
+File/folder naming conventions (camelCase, kebab-case, PascalCase).
 
-Decide on the style/standard of documentation (e.g., JSDoc standard for functions, README.md for high-level docs).
+Commenting/documentation rules (inline vs. JSDoc vs. README notes).
+
+Commit message standard (Conventional Commits or custom format).
 
 General Items
 
-Assign 1–2 members to finalize the documentation tool (summarize usage, advantages, disadvantages).
+Assign members to draft coding standards (syntax, naming, formatting).
 
-Assign 1–2 members to set coding documentation standards (commenting style, file structure notes, etc.).
+Assign members to set documentation rules (JSDoc usage, README structure).
 
-Decide where to store meeting minutes, agendas, and project records (GitHub repo / shared folder).
+Decide repository location for storing coding standards (/docs/coding-standard.md).
 
-Plan for future documentation updates (API reference, deployment guide, user manual).
+Plan periodic reviews/updates of the standard as the project grows.
