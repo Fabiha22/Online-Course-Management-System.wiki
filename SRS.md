@@ -1,4 +1,3 @@
-SRS-Online course management system
+# Software Requirements Specification (SRS)
 
-
-<meta http-equiv="refresh" content="0; url=https://raw.githubusercontent.com/Fabiha22/Online-Course-Management-System/main/resources/SRS_Online_Course_Management_System.pdf">
+**[Click Here to View the SRS PDF Directly (Opens in New Tab)](https://raw.githubusercontent.com/Fabiha22/Online-Course-Management-System/main/resources/SRS_Online_Course_Management_System.pdf)**
