@@ -2,6 +2,7 @@
 
 The Model–View–Controller (MVC) architectural pattern is chosen for the Progganwesh web application because it provides a clear separation of responsibilities and ensures scalable, maintainable, and organized development. As the platform contains multiple user roles (Student, Instructor, Admin), real-time chat, quizzes, course management, and payment processing, MVC helps control complexity by dividing the system into well-structured layers.
 
+![MVC](https://github.com/user-attachments/assets/a32318e3-a6dc-44d0-99ce-7cdf5f39d624)
 
 # **Model**
 
