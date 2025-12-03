@@ -8,3 +8,24 @@ By combining unit and integration testing, Progganwesh achieves a high level of 
 
 # **Tools Selected**
 
+<img width="959" height="222" alt="Screenshot 2025-12-03 115848" src="https://github.com/user-attachments/assets/cc25acc3-46c2-4838-8917-0081268238c8" />
+
+# **Why Jest for Unit Testing?**
+
+Industry-standard for JavaScript/Node.js applications
+
+Perfectly fits MVC component testing
+
+Supports mock objects and isolated tests
+
+Fast, lightweight, and automation-friendly
+
+# **Why Cypress for Integration Testing?**
+
+Built for end-to-end and integration testing
+
+Can test DB, API, UI, forms, authentication, and multi-module workflows together
+
+Simulates real user behavior in the browser
+
+Supports database verification and real-time testing
